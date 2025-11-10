@@ -1,0 +1,16 @@
+=== Banker's Algorithm – Output Log ===
+Reading input from file: (null)
+
+--- MENU ---
+1) Check safe state
+2) Request resources
+3) Print state
+0) Exit
+Choice: SAFE sequence: P5 P0 P0 P0 P0 
+
+--- MENU ---
+1) Check safe state
+2) Request resources
+3) Print state
+0) Exit
+Choice: 

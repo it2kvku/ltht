@@ -1,0 +1,23 @@
+=== Banker's Algorithm – Output Log ===
+Reading input from file: testdata/vd1.txt
+
+--- MENU ---
+1) Check safe state
+2) Request resources
+3) Print state
+0) Exit
+Choice: SAFE sequence: P1 P3 P4 P0 P2 
+
+--- MENU ---
+1) Check safe state
+2) Request resources
+3) Print state
+0) Exit
+Choice: Enter pid: Enter request (3 numbers): 
+--- MENU ---
+1) Check safe state
+2) Request resources
+3) Print state
+0) Exit
+Choice: 
+💾 Saved output to: testdata/vd1_out.txt
